@@ -1,0 +1,90 @@
+{
+  "game": {
+    "name": "Build a base RNG 🎲",
+    "fullName": "Build a base RNG 🎲",
+    "robloxId": "",
+    "developer": "Unknown",
+    "genre": "Strategy / Tower Defense ✅",
+    "currentVersion": "~56 天（2026-05-31） ✅",
+    "lastUpdated": "2026-07-27",
+    "platforms": [
+      "Roblox"
+    ]
+  },
+  "stats": {
+    "visits": "—",
+    "favorites": "—",
+    "onlineNow": "24.4K ✅",
+    "serverSize": 30,
+    "active": true
+  },
+  "seo": {
+    "siteTitle": "Build a base RNG 🎲 — Codes, Tier List, Calculator & Guides (2026)",
+    "siteDescription": "The best free Build a base RNG 🎲 companion: working codes, tier list, calculator, beginner guides and patch notes. Updated regularly from the latest Build a base RNG 🎲 data.",
+    "baseUrl": "https://build-a-base-rng.kiveo.org",
+    "primaryKeywords": [
+      "Build a base RNG 🎲",
+      "Build a base RNG 🎲 Roblox",
+      "Build a base RNG 🎲 codes",
+      "Build a base RNG 🎲 tier list"
+    ],
+    "secondaryKeywords": [
+      "Build a base RNG 🎲 calculator",
+      "Build a base RNG 🎲 wiki",
+      "Build a base RNG 🎲 guide",
+      "Build a base RNG 🎲 update"
+    ],
+    "defaultOgImage": "/og-default.svg"
+  },
+  "routes": [
+    {
+      "path": "/",
+      "title": "Build a base RNG 🎲 Home",
+      "priority": "1.0"
+    },
+    {
+      "path": "/codes",
+      "title": "Build a base RNG 🎲 Codes",
+      "priority": "0.9"
+    },
+    {
+      "path": "/tier-list",
+      "title": "Build a base RNG 🎲 Tier List",
+      "priority": "0.9"
+    },
+    {
+      "path": "/calculator",
+      "title": "Build a base RNG 🎲 Calculator",
+      "priority": "0.9"
+    },
+    {
+      "path": "/beginner-guide",
+      "title": "Build a base RNG 🎲 Beginner Guide",
+      "priority": "0.8"
+    },
+    {
+      "path": "/updates",
+      "title": "Build a base RNG 🎲 Updates",
+      "priority": "0.8"
+    },
+    {
+      "path": "/about",
+      "title": "About",
+      "priority": "0.5"
+    },
+    {
+      "path": "/terms",
+      "title": "Terms of Service",
+      "priority": "0.3"
+    },
+    {
+      "path": "/privacy-policy",
+      "title": "Privacy Policy",
+      "priority": "0.3"
+    }
+  ],
+  "calculator": {
+    "type": "stat",
+    "dataFile": "calculator-stat.json"
+  }
+}
